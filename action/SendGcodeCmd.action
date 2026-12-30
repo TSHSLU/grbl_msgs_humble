@@ -1,4 +1,7 @@
 string command
+# false: the goal ends when the move is done. true: it ends with the 'ok' of GRBL, which comes as soon
+# as the line is in the planner. The next line can then follow while the machine still moves.
+bool no_wait
 ---
 bool success
 ---
